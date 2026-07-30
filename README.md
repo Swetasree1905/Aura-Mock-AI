@@ -1,4 +1,4 @@
-# Aura-Mock-AI
+# Aura_Mock - AI
 Datasets---
 for interview questions
 https://www.kaggle.com/datasets/syedmharis/software-engineering-interview-questions-dataset
